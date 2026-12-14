@@ -1,0 +1,9 @@
+{
+  "Description": "Fractional anisotropy (FA) map derived from the Oxford-MM-0 DTI tensor template (unitless values in [0, 1]).",
+  "Units": "unitless",
+  "SourceFile": "Oxford-MM-0/OMM-0_DTI_FA.nii.gz",
+  "SourceURL": "https://git.fmrib.ox.ac.uk/fsl/oxford-mm-templates/-/raw/0e5c8784bc0e433899828714a9dd1fb52e31ad01/Oxford-MM-0/OMM-0_DTI_FA.nii.gz",
+  "SourceSHA256": "159bd6f1db1370e2ef6324bc110bb2c6f1899b372a2461ed30406d676874f3f4",
+  "SpatialReference": "Rigidly aligned to MNI152NLin6Asym (preserving UK Biobank average brain size and shape).",
+  "Orientation": "RAS+ (reoriented from upstream LAS without interpolation)."
+}

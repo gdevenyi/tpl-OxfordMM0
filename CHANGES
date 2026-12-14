@@ -1,0 +1,9 @@
+1.0.0 2026-12-14
+  - Initial TemplateFlow 2.0.0 curation of Oxford-MM-0 (OMM-0) from official FMRIB
+    GitLab commit 0e5c8784bc0e433899828714a9dd1fb52e31ad01 (OSF 10.17605/OSF.IO/S9GE4).
+  - Reoriented 10 upstream NIfTI volumes from LAS to RAS+ without interpolation.
+  - Stored T1w, FLAIR, and FA volumes as scaled int16 (TF709) while preserving exact 0.0
+    background (using scl_inter = 0.0 on FLAIR) and full float32 on MD and probseg maps.
+  - Derived verified unscaled uint8 binary brain mask (T1_brain_mask_average >= 0.5,
+    matching OMM-0_T2_FLAIR_brain > 0 identically) for NiPreps / fMRIPrep compatibility.
+  - Added BIDS 1.11 / TemplateFlow 2.0.0 metadata, sidecars, LICENSE, and README.md.

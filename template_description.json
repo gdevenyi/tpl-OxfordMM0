@@ -1,0 +1,43 @@
+{
+  "Identifier": "OxfordMM0",
+  "Name": "Oxford-MM-0 (OMM-0) Multimodal UK Biobank MRI Brain Template",
+  "Description": "Multimodal (T1w, T2-FLAIR, DTI) MRI brain template built from 713 UK Biobank participants aged 45-81 years and rigidly aligned to MNI space.",
+  "Authors": [
+    "Arthofer C",
+    "Smith SM",
+    "Jenkinson M",
+    "Andersson J",
+    "Lange FJ"
+  ],
+  "License": "CC-BY-SA-4.0",
+  "Species": "Homo sapiens",
+  "Version": "0.0",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1162/imag_a_00361",
+    "https://doi.org/10.17605/OSF.IO/S9GE4",
+    "https://git.fmrib.ox.ac.uk/fsl/oxford-mm-templates",
+    "https://open.win.ox.ac.uk/pages/fsl/oxford-mm-templates/"
+  ],
+  "HowToAcknowledge": "Please cite Arthofer et al. (2021) OHBM, Arthofer et al. (2024) Imaging Neuroscience 2 (https://doi.org/10.1162/imag_a_00361), and the Oxford-MM OSF archive (https://doi.org/10.17605/OSF.IO/S9GE4).",
+  "BIDSVersion": "1.11.0",
+  "TemplateFlowVersion": "2.0.0",
+  "res": {
+    "1": {
+      "zooms": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "shape": [
+        182,
+        218,
+        182
+      ],
+      "origin": [
+        -91.0,
+        -126.0,
+        -72.0
+      ]
+    }
+  }
+}

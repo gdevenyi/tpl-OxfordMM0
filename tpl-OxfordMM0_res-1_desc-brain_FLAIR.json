@@ -1,0 +1,9 @@
+{
+  "Description": "Brain-extracted T2-FLAIR multimodal template (Oxford-MM-0), masked from the whole-head FLAIR template at average brain probability >= 0.5.",
+  "SkullStripped": true,
+  "SourceFile": "Oxford-MM-0/OMM-0_T2_FLAIR_brain.nii.gz",
+  "SourceURL": "https://git.fmrib.ox.ac.uk/fsl/oxford-mm-templates/-/raw/0e5c8784bc0e433899828714a9dd1fb52e31ad01/Oxford-MM-0/OMM-0_T2_FLAIR_brain.nii.gz",
+  "SourceSHA256": "42726453b21f032fa64495956fe2938b3d86b48202bb74cb20d24ef4240b1831",
+  "SpatialReference": "Rigidly aligned to MNI152NLin6Asym (preserving UK Biobank average brain size and shape).",
+  "Orientation": "RAS+ (reoriented from upstream LAS without interpolation)."
+}

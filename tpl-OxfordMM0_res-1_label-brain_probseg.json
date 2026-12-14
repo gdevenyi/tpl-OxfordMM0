@@ -1,0 +1,8 @@
+{
+  "Description": "Continuous average T1 brain mask across the 713 UK Biobank participants in Oxford-MM-0 space (voxel probabilities in [0, 1]).",
+  "SourceFile": "Oxford-MM-0/OMM-0_T1_brain_mask_average.nii.gz",
+  "SourceURL": "https://git.fmrib.ox.ac.uk/fsl/oxford-mm-templates/-/raw/0e5c8784bc0e433899828714a9dd1fb52e31ad01/Oxford-MM-0/OMM-0_T1_brain_mask_average.nii.gz",
+  "SourceSHA256": "c2fb6e6b24db0309cb386333702874a738da4595796c5ff55b16e7dd4c2d7f6b",
+  "SpatialReference": "Rigidly aligned to MNI152NLin6Asym (preserving UK Biobank average brain size and shape).",
+  "Orientation": "RAS+ (reoriented from upstream LAS without interpolation)."
+}

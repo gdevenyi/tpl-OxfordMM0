@@ -1,0 +1,9 @@
+{
+  "Description": "Brain-extracted T1-weighted multimodal template (Oxford-MM-0).",
+  "SkullStripped": true,
+  "SourceFile": "Oxford-MM-0/OMM-0_T1_brain.nii.gz",
+  "SourceURL": "https://git.fmrib.ox.ac.uk/fsl/oxford-mm-templates/-/raw/0e5c8784bc0e433899828714a9dd1fb52e31ad01/Oxford-MM-0/OMM-0_T1_brain.nii.gz",
+  "SourceSHA256": "5ce929d0d2fb7eeb86a19fd25bb6d293c5b86892b3a3ff8743d25ea146560c84",
+  "SpatialReference": "Rigidly aligned to MNI152NLin6Asym (preserving UK Biobank average brain size and shape).",
+  "Orientation": "RAS+ (reoriented from upstream LAS without interpolation)."
+}

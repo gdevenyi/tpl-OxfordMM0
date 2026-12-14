@@ -1,0 +1,10 @@
+{
+  "Description": "Binary brain mask derived from tpl-OxfordMM0_res-1_label-brain_probseg.nii.gz at threshold >= 0.5. Matches OMM-0_T2_FLAIR_brain.nii.gz > 0 with 0 differing voxels across the entire volume and reproduces OMM-0_T2_FLAIR_brain exactly when applied to OMM-0_T2_FLAIR_head.",
+  "DerivedFrom": [
+    "tpl-OxfordMM0_res-1_label-brain_probseg.nii.gz",
+    "tpl-OxfordMM0_res-1_desc-brain_FLAIR.nii.gz"
+  ],
+  "DerivationRule": "OMM-0_T1_brain_mask_average >= 0.5 (uint8, unscaled)",
+  "SpatialReference": "Rigidly aligned to MNI152NLin6Asym (preserving UK Biobank average brain size and shape).",
+  "Orientation": "RAS+ (reoriented from upstream LAS without interpolation)."
+}

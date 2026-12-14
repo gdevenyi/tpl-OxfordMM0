@@ -1,0 +1,8 @@
+{
+  "Description": "Weighted DTI brain mask for tensor registration with MMORF (--mask_ref_tensor). Values lie in [0.0, 1.0] to reduce the effect of edge noise around the brain during registration (a registration weight map rather than a strict tissue probability).",
+  "SourceFile": "Oxford-MM-0/OMM-0_DTI_mask.nii.gz",
+  "SourceURL": "https://git.fmrib.ox.ac.uk/fsl/oxford-mm-templates/-/raw/0e5c8784bc0e433899828714a9dd1fb52e31ad01/Oxford-MM-0/OMM-0_DTI_mask.nii.gz",
+  "SourceSHA256": "de13d7a3d481ab732ac280c66fc6ae1c738c99b3d97f5d74d843531f5d1112fd",
+  "SpatialReference": "Rigidly aligned to MNI152NLin6Asym (preserving UK Biobank average brain size and shape).",
+  "Orientation": "RAS+ (reoriented from upstream LAS without interpolation)."
+}

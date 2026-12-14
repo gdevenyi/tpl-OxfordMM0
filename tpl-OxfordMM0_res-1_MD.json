@@ -1,0 +1,9 @@
+{
+  "Description": "Mean diffusivity (MD) map derived from the Oxford-MM-0 DTI tensor template.",
+  "Units": "mm^2/s",
+  "SourceFile": "Oxford-MM-0/OMM-0_DTI_MD.nii.gz",
+  "SourceURL": "https://git.fmrib.ox.ac.uk/fsl/oxford-mm-templates/-/raw/0e5c8784bc0e433899828714a9dd1fb52e31ad01/Oxford-MM-0/OMM-0_DTI_MD.nii.gz",
+  "SourceSHA256": "8b78b417cae86b71d45145be0c52567b6ef4cd21e09daeb8f7ed72f981fffcb7",
+  "SpatialReference": "Rigidly aligned to MNI152NLin6Asym (preserving UK Biobank average brain size and shape).",
+  "Orientation": "RAS+ (reoriented from upstream LAS without interpolation)."
+}

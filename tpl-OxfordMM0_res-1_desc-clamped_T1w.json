@@ -1,0 +1,9 @@
+{
+  "Description": "Whole-head T1-weighted multimodal template (Oxford-MM-0) with high intensities in the skull clamped.",
+  "SkullStripped": false,
+  "SourceFile": "Oxford-MM-0/OMM-0_T1_head_clamped.nii.gz",
+  "SourceURL": "https://git.fmrib.ox.ac.uk/fsl/oxford-mm-templates/-/raw/0e5c8784bc0e433899828714a9dd1fb52e31ad01/Oxford-MM-0/OMM-0_T1_head_clamped.nii.gz",
+  "SourceSHA256": "ef347b3da973ed69395cba8c6fb45f080697d2e54af3f22a719866fc2bf850b5",
+  "SpatialReference": "Rigidly aligned to MNI152NLin6Asym (preserving UK Biobank average brain size and shape).",
+  "Orientation": "RAS+ (reoriented from upstream LAS without interpolation)."
+}

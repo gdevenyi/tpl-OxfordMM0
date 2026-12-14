@@ -1,0 +1,9 @@
+{
+  "Description": "Whole-head T1-weighted multimodal template (Oxford-MM-0) built from 713 UK Biobank participants uniformly sampled across ages 45 to 81 years (50% female, 50% male) and rigidly aligned to MNI space.",
+  "SkullStripped": false,
+  "SourceFile": "Oxford-MM-0/OMM-0_T1_head.nii.gz",
+  "SourceURL": "https://git.fmrib.ox.ac.uk/fsl/oxford-mm-templates/-/raw/0e5c8784bc0e433899828714a9dd1fb52e31ad01/Oxford-MM-0/OMM-0_T1_head.nii.gz",
+  "SourceSHA256": "307dbb807da40488a0b35038b9c45b5cb4fe764d813e14fb7f6c30218f5be207",
+  "SpatialReference": "Rigidly aligned to MNI152NLin6Asym (preserving UK Biobank average brain size and shape).",
+  "Orientation": "RAS+ (reoriented from upstream LAS without interpolation)."
+}
